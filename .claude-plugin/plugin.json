@@ -1,0 +1,13 @@
+{
+  "name": "studio-videos",
+  "version": "0.1.0",
+  "description": "Plugin Claude Code pour créer des vidéos dans le style de la chaîne de sfalloudiene : idées, scripts, titres, miniatures, montage et publication.",
+  "author": {
+    "name": "sfalloudiene",
+    "url": "https://github.com/sfalloudiene"
+  },
+  "homepage": "https://github.com/sfalloudiene/studio-videos",
+  "repository": "https://github.com/sfalloudiene/studio-videos",
+  "license": "MIT",
+  "keywords": ["video", "youtube", "shorts", "script", "content-creation"]
+}

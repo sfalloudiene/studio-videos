@@ -1,0 +1,13 @@
+{
+  "name": "sfalloudiene-plugins",
+  "owner": {
+    "name": "sfalloudiene"
+  },
+  "plugins": [
+    {
+      "name": "studio-videos",
+      "source": "./",
+      "description": "Créer des vidéos dans le style de ma chaîne."
+    }
+  ]
+}
